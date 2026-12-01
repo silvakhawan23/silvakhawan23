@@ -1,10 +1,15 @@
  ## Olá, sou Khawan saiba um pouco sobre mim...
 <h1 align="left">Sobre mim</h1>
 
-Atualmente, trabalho como desenvolverdor na Sankhya com o foco em java para a construção de integração e extensão e botões de ação,  estou cursando Engenharia da Computação no Instituto Federal de Mato Grosso trabalho na empresa Sankhya na parte de banco de dados ,  habilidades  em linguagens como C, Python, sql e Java. Além disso,  linguagens essenciais para
-o desenvolvimento web, como CSS e HTML. Estou sempre em busca de aprimorar minhas habilidades e 
-conhecimentos, explorando novas oportunidades na área. Meu 
-comprometimento se da em me destacar no campo da Engenharia da Computação.
+Graduando em Engenharia da Computação pelo Instituto Federal de Mato Grosso (IFMT), com experiência em desenvolvimento de software, engenharia de dados e Business Intelligence.
+
+Atuo no desenvolvimento de aplicações web, implementando soluções frontend e backend, APIs, integrações entre sistemas e regras de negócio, utilizando tecnologias como Python, Java, React, Next.js, TypeScript, Flask e PostgreSQL.
+
+Possuo experiência na construção de ferramentas próprias de ETL, integração de múltiplas fontes de dados, modelagem dimensional, automação de processos e desenvolvimento de dashboards e indicadores para apoio à tomada de decisão.
+
+Minha trajetória profissional inclui projetos envolvendo sistemas ERP, plataformas de rastreamento geográfico, simulação de dados operacionais e soluções de informações institucionais.
+
+Tenho interesse em desenvolvimento de software, engenharia de dados, arquitetura de sistemas e novas tecnologias, buscando construir soluções eficientes, escaláveis e alinhadas às necessidades de negócio.
 
 
 
